@@ -1,0 +1,13 @@
+%chk=co2dimer_hf321.chk
+# HF/3-21G opt freq
+
+CO2 dimer slipped parallel (exp initial geom)
+
+0 1
+C    0.000    0.000    0.000
+O    0.000    0.000   -1.160
+O    0.000    0.000    1.160
+C    3.051    0.000    1.914
+O    3.051    0.000    0.754
+O    3.051    0.000    3.074
+ 

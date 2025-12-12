@@ -1,0 +1,678 @@
+ Entering Link 1 = C:\G09W\l1.exe PID=     15540.
+  
+ Copyright (c) 1988,1990,1992,1993,1995,1998,2003,2009,2013,
+            Gaussian, Inc.  All Rights Reserved.
+  
+ This is part of the Gaussian(R) 09 program.  It is based on
+ the Gaussian(R) 03 system (copyright 2003, Gaussian, Inc.),
+ the Gaussian(R) 98 system (copyright 1998, Gaussian, Inc.),
+ the Gaussian(R) 94 system (copyright 1995, Gaussian, Inc.),
+ the Gaussian 92(TM) system (copyright 1992, Gaussian, Inc.),
+ the Gaussian 90(TM) system (copyright 1990, Gaussian, Inc.),
+ the Gaussian 88(TM) system (copyright 1988, Gaussian, Inc.),
+ the Gaussian 86(TM) system (copyright 1986, Carnegie Mellon
+ University), and the Gaussian 82(TM) system (copyright 1983,
+ Carnegie Mellon University). Gaussian is a federally registered
+ trademark of Gaussian, Inc.
+  
+ This software contains proprietary and confidential information,
+ including trade secrets, belonging to Gaussian, Inc.
+  
+ This software is provided under written license and may be
+ used, copied, transmitted, or stored only in accord with that
+ written license.
+  
+ The following legend is applicable only to US Government
+ contracts under FAR:
+  
+                    RESTRICTED RIGHTS LEGEND
+  
+ Use, reproduction and disclosure by the US Government is
+ subject to restrictions as set forth in subparagraphs (a)
+ and (c) of the Commercial Computer Software - Restricted
+ Rights clause in FAR 52.227-19.
+  
+ Gaussian, Inc.
+ 340 Quinnipiac St., Bldg. 40, Wallingford CT 06492
+  
+  
+ ---------------------------------------------------------------
+ Warning -- This program may not be used in any manner that
+ competes with the business of Gaussian, Inc. or will provide
+ assistance to any competitor of Gaussian, Inc.  The licensee
+ of this program is prohibited from giving any competitor of
+ Gaussian, Inc. access to this program.  By using this program,
+ the user acknowledges that Gaussian, Inc. is engaged in the
+ business of creating and licensing software in the field of
+ computational chemistry and represents and warrants to the
+ licensee that it is not a competitor of Gaussian, Inc. and that
+ it will not use this program in any manner prohibited above.
+ ---------------------------------------------------------------
+  
+
+ Cite this work as:
+ Gaussian 09, Revision D.01,
+ M. J. Frisch, G. W. Trucks, H. B. Schlegel, G. E. Scuseria, 
+ M. A. Robb, J. R. Cheeseman, G. Scalmani, V. Barone, B. Mennucci, 
+ G. A. Petersson, H. Nakatsuji, M. Caricato, X. Li, H. P. Hratchian, 
+ A. F. Izmaylov, J. Bloino, G. Zheng, J. L. Sonnenberg, M. Hada, 
+ M. Ehara, K. Toyota, R. Fukuda, J. Hasegawa, M. Ishida, T. Nakajima, 
+ Y. Honda, O. Kitao, H. Nakai, T. Vreven, J. A. Montgomery, Jr., 
+ J. E. Peralta, F. Ogliaro, M. Bearpark, J. J. Heyd, E. Brothers, 
+ K. N. Kudin, V. N. Staroverov, T. Keith, R. Kobayashi, J. Normand, 
+ K. Raghavachari, A. Rendell, J. C. Burant, S. S. Iyengar, J. Tomasi, 
+ M. Cossi, N. Rega, J. M. Millam, M. Klene, J. E. Knox, J. B. Cross, 
+ V. Bakken, C. Adamo, J. Jaramillo, R. Gomperts, R. E. Stratmann, 
+ O. Yazyev, A. J. Austin, R. Cammi, C. Pomelli, J. W. Ochterski, 
+ R. L. Martin, K. Morokuma, V. G. Zakrzewski, G. A. Voth, 
+ P. Salvador, J. J. Dannenberg, S. Dapprich, A. D. Daniels, 
+ O. Farkas, J. B. Foresman, J. V. Ortiz, J. Cioslowski, 
+ and D. J. Fox, Gaussian, Inc., Wallingford CT, 2013.
+ 
+ ******************************************
+ Gaussian 09:  IA32W-G09RevD.01 24-Apr-2013
+                05-Dec-2025 
+ ******************************************
+ %chk=b3lyp_co2_dimer.chk
+ --------------------------------------
+ # b3lyp/6-31g(d) counterpoise=2 Nosymm
+ --------------------------------------
+ 1/38=1,62=2/1;
+ 2/12=2,15=1,17=6,18=5,40=1/2;
+ 1/38=1,53=2,62=2,63=1/22;
+ 3/5=1,6=6,7=1,11=2,16=1,25=1,30=1,74=-5/1,2,3;
+ 4//1;
+ 5/5=2,38=5/2;
+ 6/7=2,8=2,9=2,10=2,28=1/1;
+ 1/53=2,62=2,63=1/22;
+ 3/5=7,6=11,7=1,11=2,16=1,25=1,30=1,74=-5,82=7/1,2,3;
+ 4//1;
+ 5/5=2,38=5/2;
+ 6/7=2,8=2,9=2,10=2,28=1/1;
+ 1/53=2,62=2,63=1/22(-4);
+ 99/5=1,9=1/99;
+ ------------------------------
+ co2_dimer with bsse correction
+ ------------------------------
+ Symbolic Z-matrix:
+ Charge =  0 Multiplicity = 1 in supermolecule
+ Charge =  0 Multiplicity = 1 in fragment      1.
+ Charge =  0 Multiplicity = 1 in fragment      2.
+ C(Fragment=1)         0.        0.        0. 
+ O(Fragment=1)         0.        0.       -1.16 
+ O(Fragment=1)         0.        0.        1.16 
+ C(Fragment=2)         3.051     0.        1.914 
+ O(Fragment=2)         3.051     0.        0.754 
+ O(Fragment=2)         3.051     0.        3.074 
+ 
+                          Input orientation:                          
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          6           0        0.000000    0.000000    0.000000
+      2          8           0        0.000000    0.000000   -1.160000
+      3          8           0        0.000000    0.000000    1.160000
+      4          6           0        3.051000    0.000000    1.914000
+      5          8           0        3.051000    0.000000    0.754000
+      6          8           0        3.051000    0.000000    3.074000
+ ---------------------------------------------------------------------
+                    Distance matrix (angstroms):
+                    1          2          3          4          5
+     1  C    0.000000
+     2  O    1.160000   0.000000
+     3  O    1.160000   2.320000   0.000000
+     4  C    3.601666   4.331060   3.142788   0.000000
+     5  O    3.142788   3.601666   3.077895   1.160000   0.000000
+     6  O    4.331060   5.218751   3.601666   1.160000   2.320000
+                    6
+     6  O    0.000000
+ Symmetry turned off by external request.
+ Stoichiometry    C2O4
+ Framework group  C2H[SGH(C2O4)]
+ Deg. of freedom     5
+ Full point group                 C2H     NOp   4
+ Rotational constants (GHZ):      9.0473227      1.6015840      1.3607075
+ Mismatch for IA=      1 IOp=  2 Frag=      1 JA=      4 Frag=      2
+ Mismatch for IA=      2 IOp=  2 Frag=      1 JA=      6 Frag=      2
+ Mismatch for IA=      3 IOp=  2 Frag=      1 JA=      5 Frag=      2
+ Mismatch for IA=      4 IOp=  2 Frag=      2 JA=      1 Frag=      1
+ Mismatch for IA=      5 IOp=  2 Frag=      2 JA=      3 Frag=      1
+ Mismatch for IA=      6 IOp=  2 Frag=      2 JA=      2 Frag=      1
+ Symmetry turned off in CkCPSy: fragments do not conform to real system point group.
+ CPIOFr:  IOpCl= 0 IRwI=-2 IRwCP=20731 ICalc=  0 LCPTot=        5514 Len1MO=       12654 IndFrg=       18168
+ CPIOFr:  IOpCl= 0 IRwI= 4 IRwCP=20731 ICalc=  0 LCPTot=        5514 Len1MO=       12654 IndFrg=       18168
+ Counterpoise: doing full dimer calculation.
+ Standard basis: 6-31G(d) (6D, 7F)
+    90 basis functions,   168 primitive gaussians,    90 cartesian basis functions
+    22 alpha electrons       22 beta electrons
+       nuclear repulsion energy       186.2664863019 Hartrees.
+ NAtoms=    6 NActive=    6 NUniq=    6 SFac= 1.00D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    262144 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned off.
+ One-electron integrals computed using PRISM.
+ NBasis=    90 RedAO= T EigKep=  2.64D-03  NBF=    90
+ NBsUse=    90 1.00D-06 EigRej= -1.00D+00 NBFU=    90
+ ExpMin= 1.69D-01 ExpMax= 5.48D+03 ExpMxC= 8.25D+02 IAcc=1 IRadAn=         1 AccDes= 0.00D+00
+ Harris functional with IExCor=  402 and IRadAn=       1 diagonalized for initial guess.
+ HarFok:  IExCor=  402 AccDes= 0.00D+00 IRadAn=         1 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=     500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Symmetry not used in FoFCou.
+ Keep R1 ints in memory in canonical form, NReq=9336233.
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ Integral accuracy reduced to 1.0D-05 until final iterations.
+ Initial convergence to 1.0D-05 achieved.  Increase integral accuracy.
+ SCF Done:  E(RB3LYP) =  -377.163085650     A.U. after   12 cycles
+            NFock= 12  Conv=0.35D-08     -V/T= 2.0085
+
+ **********************************************************************
+
+            Population analysis using the SCF density.
+
+ **********************************************************************
+
+ Alpha  occ. eigenvalues --  -19.23704 -19.23704 -19.23599 -19.23599 -10.38408
+ Alpha  occ. eigenvalues --  -10.38408  -1.16810  -1.16621  -1.12619  -1.12555
+ Alpha  occ. eigenvalues --   -0.56451  -0.56196  -0.52717  -0.51994  -0.51915
+ Alpha  occ. eigenvalues --   -0.51751  -0.51647  -0.50908  -0.37538  -0.37281
+ Alpha  occ. eigenvalues --   -0.37196  -0.36942
+ Alpha virt. eigenvalues --    0.02484   0.03276   0.03628   0.04473   0.07246
+ Alpha virt. eigenvalues --    0.10443   0.35575   0.35576   0.44808   0.45298
+ Alpha virt. eigenvalues --    0.48689   0.51938   0.57299   0.64370   0.73253
+ Alpha virt. eigenvalues --    0.75089   0.77788   0.78909   0.86868   0.87801
+ Alpha virt. eigenvalues --    0.88051   0.96730   1.01074   1.02597   1.04474
+ Alpha virt. eigenvalues --    1.06043   1.06562   1.13028   1.35584   1.38875
+ Alpha virt. eigenvalues --    1.38895   1.38910   1.40066   1.40374   1.41192
+ Alpha virt. eigenvalues --    1.41200   1.42042   1.47502   1.72287   1.72339
+ Alpha virt. eigenvalues --    1.72374   1.72480   1.85169   1.88104   2.03393
+ Alpha virt. eigenvalues --    2.03399   2.03564   2.03666   2.13102   2.13511
+ Alpha virt. eigenvalues --    2.13573   2.14574   2.74705   2.75810   2.92462
+ Alpha virt. eigenvalues --    2.93577   2.96611   2.96646   2.96963   2.98583
+ Alpha virt. eigenvalues --    3.04960   3.11198   3.72667   3.84619   4.39097
+ Alpha virt. eigenvalues --    4.40412   4.48105   4.53689
+          Condensed to atoms (all electrons):
+               1          2          3          4          5          6
+     1  C    4.087658   0.597956   0.580842   0.000368   0.005942  -0.000097
+     2  O    0.597956   7.777959  -0.020263  -0.000097  -0.000252   0.000000
+     3  O    0.580842  -0.020263   7.808078   0.005942  -0.002321  -0.000252
+     4  C    0.000368  -0.000097   0.005942   4.087658   0.580842   0.597956
+     5  O    0.005942  -0.000252  -0.002321   0.580842   7.808078  -0.020263
+     6  O   -0.000097   0.000000  -0.000252   0.597956  -0.020263   7.777959
+ Mulliken charges:
+               1
+     1  C    0.727329
+     2  O   -0.355303
+     3  O   -0.372026
+     4  C    0.727329
+     5  O   -0.372026
+     6  O   -0.355303
+ Sum of Mulliken charges =   0.00000
+ Mulliken charges with hydrogens summed into heavy atoms:
+               1
+     1  C    0.727329
+     2  O   -0.355303
+     3  O   -0.372026
+     4  C    0.727329
+     5  O   -0.372026
+     6  O   -0.355303
+         Mulliken charges condensed to fragments:
+      1      0.000000
+      2      0.000000
+ Electronic spatial extent (au):  <R**2>=           1243.5392
+ Charge=              0.0000 electrons
+ Dipole moment (field-independent basis, Debye):
+    X=              0.0000    Y=              0.0000    Z=              0.0000  Tot=              0.0000
+ Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=            -28.7358   YY=            -28.8109   ZZ=            -37.4765
+   XY=              0.0000   XZ=              0.2562   YZ=              0.0000
+ Traceless Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=              2.9386   YY=              2.8635   ZZ=             -5.8021
+   XY=              0.0000   XZ=              0.2562   YZ=              0.0000
+ Octapole moment (field-independent basis, Debye-Ang**2):
+  XXX=           -131.5095  YYY=              0.0000  ZZZ=           -107.5950  XYY=            -43.9510
+  XXY=              0.0000  XXZ=            -26.7187  XZZ=            -56.6801  YZZ=              0.0000
+  YYZ=            -27.5720  XYZ=              0.0000
+ Hexadecapole moment (field-independent basis, Debye-Ang**3):
+ XXXX=           -823.7624 YYYY=            -20.5752 ZZZZ=           -609.8406 XXXY=              0.0000
+ XXXZ=           -249.6249 YYYX=              0.0000 YYYZ=              0.0000 ZZZX=           -327.8286
+ ZZZY=              0.0000 XXYY=           -140.9419 XXZZ=           -261.4287 YYZZ=            -88.3129
+ XXYZ=              0.0000 YYXZ=            -84.0363 ZZXY=              0.0000
+ N-N= 1.862664863019D+02 E-N=-1.258608214182D+03  KE= 3.739978985831D+02
+ CPIOFr:  IOpCl= 0 IRwI=-1 IRwCP=  731 ICalc= -1 LCPTot=       13308 Len1MO=       33882 IndFrg=       13308
+ CPIOFr:  IOpCl= 0 IRwI=-1 IRwCP=  731 ICalc=  0 LCPTot=       13308 Len1MO=       33882 IndFrg=       47190
+ CPIOFr:  IOpCl= 0 IRwI=-2 IRwCP=20731 ICalc=  1 LCPTot=        5514 Len1MO=       12654 IndFrg=       30822
+ CPIOFr:  IOpCl= 0 IRwI= 4 IRwCP=20731 ICalc=  1 LCPTot=        5514 Len1MO=       12654 IndFrg=       30822
+ Counterpoise: doing DCBS calculation for fragment   1 NewBq=T
+ Basis read from rwf:  (6D, 7F)
+    90 basis functions,   168 primitive gaussians,    90 cartesian basis functions
+    11 alpha electrons       11 beta electrons
+       nuclear repulsion energy        58.3919678444 Hartrees.
+ NAtoms=    6 NActive=    6 NUniq=    6 SFac= 1.00D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    262144 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned off.
+ One-electron integrals computed using PRISM.
+ NBasis=    90 RedAO= T EigKep=  2.64D-03  NBF=    90
+ NBsUse=    90 1.00D-06 EigRej= -1.00D+00 NBFU=    90
+ ExpMin= 1.69D-01 ExpMax= 5.48D+03 ExpMxC= 8.25D+02 IAcc=1 IRadAn=         1 AccDes= 0.00D+00
+ Harris functional with IExCor=  402 and IRadAn=       1 diagonalized for initial guess.
+ HarFok:  IExCor=  402 AccDes= 0.00D+00 IRadAn=         1 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=     500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Symmetry not used in FoFCou.
+ Keep R1 ints in memory in canonical form, NReq=9336233.
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ Integral accuracy reduced to 1.0D-05 until final iterations.
+ Initial convergence to 1.0D-05 achieved.  Increase integral accuracy.
+ SCF Done:  E(RB3LYP) =  -188.581376500     A.U. after   12 cycles
+            NFock= 12  Conv=0.33D-08     -V/T= 2.0085
+
+ **********************************************************************
+
+            Population analysis using the SCF density.
+
+ **********************************************************************
+
+ Alpha  occ. eigenvalues --  -19.23613 -19.23562 -10.38301  -1.16634  -1.12505
+ Alpha  occ. eigenvalues --   -0.56164  -0.51784  -0.51695  -0.51694  -0.37142
+ Alpha  occ. eigenvalues --   -0.37130
+ Alpha virt. eigenvalues --    0.03477   0.03536   0.07785   0.15710   0.26496
+ Alpha virt. eigenvalues --    0.32922   0.37071   0.39787   0.47254   0.49056
+ Alpha virt. eigenvalues --    0.54636   0.59521   0.69016   0.71412   0.74395
+ Alpha virt. eigenvalues --    0.77131   0.81673   0.85139   0.87095   0.91238
+ Alpha virt. eigenvalues --    0.91271   0.93799   0.97991   1.04672   1.05713
+ Alpha virt. eigenvalues --    1.11727   1.38951   1.39436   1.40569   1.41297
+ Alpha virt. eigenvalues --    1.41680   1.65388   1.72479   1.72839   1.86331
+ Alpha virt. eigenvalues --    2.03496   2.03550   2.13434   2.13719   2.40431
+ Alpha virt. eigenvalues --    2.47534   2.49734   2.51931   2.53183   2.65888
+ Alpha virt. eigenvalues --    2.65924   2.74889   2.78619   2.78725   2.86625
+ Alpha virt. eigenvalues --    2.93077   2.95140   2.96928   2.97407   3.07371
+ Alpha virt. eigenvalues --    3.09066   3.18312   3.18391   3.71185   3.71838
+ Alpha virt. eigenvalues --    3.77654   3.85521   4.01900   4.03163   4.32935
+ Alpha virt. eigenvalues --    4.41300   4.42494   4.50467   4.58133   5.27650
+ Alpha virt. eigenvalues --    5.39326   5.41993   5.56745   5.56860   7.00436
+ Alpha virt. eigenvalues --    8.94149  24.05134  38.23568  39.96976
+          Condensed to atoms (all electrons):
+               1          2          3          4          5          6
+     1  C    4.092000   0.597781   0.584749   0.000233   0.000231   0.000009
+     2  O    0.597781   7.782374  -0.020734  -0.000080   0.000040   0.000000
+     3  O    0.584749  -0.020734   7.790476   0.004838   0.000068  -0.000145
+     4  C    0.000233  -0.000080   0.004838   0.002767  -0.000485  -0.000785
+     5  O    0.000231   0.000040   0.000068  -0.000485   0.000356   0.000003
+     6  O    0.000009   0.000000  -0.000145  -0.000785   0.000003   0.000578
+ Mulliken charges:
+               1
+     1  C    0.724997
+     2  O   -0.359381
+     3  O   -0.359254
+     4  C   -0.006488
+     5  O   -0.000214
+     6  O    0.000340
+ Sum of Mulliken charges =   0.00000
+ Mulliken charges with hydrogens summed into heavy atoms:
+               1
+     1  C    0.724997
+     2  O   -0.359381
+     3  O   -0.359254
+     4  C   -0.006488
+     5  O   -0.000214
+     6  O    0.000340
+         Mulliken charges condensed to fragments:
+      1      0.006361
+      2     -0.006361
+ Electronic spatial extent (au):  <R**2>=            112.4368
+ Charge=              0.0000 electrons
+ Dipole moment (field-independent basis, Debye):
+    X=             -0.0497    Y=              0.0000    Z=             -0.0310  Tot=              0.0585
+ Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=            -14.4931   YY=            -14.4078   ZZ=            -18.9194
+   XY=              0.0000   XZ=             -0.0746   YZ=              0.0000
+ Traceless Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=              1.4470   YY=              1.5323   ZZ=             -2.9793
+   XY=              0.0000   XZ=             -0.0746   YZ=              0.0000
+ Octapole moment (field-independent basis, Debye-Ang**2):
+  XXX=             -0.2005  YYY=              0.0000  ZZZ=             -0.1280  XYY=             -0.0190
+  XXY=              0.0000  XXZ=             -0.1338  XZZ=             -0.1260  YZZ=              0.0000
+  YYZ=             -0.0143  XYZ=              0.0000
+ Hexadecapole moment (field-independent basis, Debye-Ang**3):
+ XXXX=            -10.7339 YYYY=            -10.2917 ZZZZ=            -99.3631 XXXY=              0.0000
+ XXXZ=             -0.2730 YYYX=              0.0000 YYYZ=              0.0000 ZZZX=             -0.2580
+ ZZZY=              0.0000 XXYY=             -3.4709 XXZZ=            -18.0488 YYZZ=            -17.8390
+ XXYZ=              0.0000 YYXZ=             -0.0322 ZZXY=              0.0000
+ N-N= 5.839196784441D+01 E-N=-5.598396639837D+02  KE= 1.869954289885D+02
+ CPIOFr:  IOpCl= 0 IRwI=-1 IRwCP=  731 ICalc=  1 LCPTot=       13308 Len1MO=       33882 IndFrg=       81072
+ CPIOFr:  IOpCl= 0 IRwI=-2 IRwCP=20731 ICalc=  2 LCPTot=        5514 Len1MO=       12654 IndFrg=       43476
+ CPIOFr:  IOpCl= 0 IRwI= 4 IRwCP=20731 ICalc=  2 LCPTot=        5514 Len1MO=       12654 IndFrg=       43476
+ Counterpoise: doing DCBS calculation for fragment   2 NewBq=T
+ Basis read from rwf:  (6D, 7F)
+    90 basis functions,   168 primitive gaussians,    90 cartesian basis functions
+    11 alpha electrons       11 beta electrons
+       nuclear repulsion energy        58.3919678444 Hartrees.
+ NAtoms=    6 NActive=    6 NUniq=    6 SFac= 1.00D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    262144 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned off.
+ One-electron integrals computed using PRISM.
+ NBasis=    90 RedAO= T EigKep=  2.64D-03  NBF=    90
+ NBsUse=    90 1.00D-06 EigRej= -1.00D+00 NBFU=    90
+ ExpMin= 1.69D-01 ExpMax= 5.48D+03 ExpMxC= 8.25D+02 IAcc=1 IRadAn=         1 AccDes= 0.00D+00
+ Harris functional with IExCor=  402 and IRadAn=       1 diagonalized for initial guess.
+ HarFok:  IExCor=  402 AccDes= 0.00D+00 IRadAn=         1 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=     500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Symmetry not used in FoFCou.
+ Keep R1 ints in memory in canonical form, NReq=9336233.
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ Integral accuracy reduced to 1.0D-05 until final iterations.
+ Initial convergence to 1.0D-05 achieved.  Increase integral accuracy.
+ SCF Done:  E(RB3LYP) =  -188.581376500     A.U. after   12 cycles
+            NFock= 12  Conv=0.33D-08     -V/T= 2.0085
+
+ **********************************************************************
+
+            Population analysis using the SCF density.
+
+ **********************************************************************
+
+ Alpha  occ. eigenvalues --  -19.23613 -19.23562 -10.38301  -1.16634  -1.12505
+ Alpha  occ. eigenvalues --   -0.56164  -0.51784  -0.51695  -0.51694  -0.37142
+ Alpha  occ. eigenvalues --   -0.37130
+ Alpha virt. eigenvalues --    0.03477   0.03536   0.07785   0.15710   0.26496
+ Alpha virt. eigenvalues --    0.32922   0.37071   0.39787   0.47254   0.49056
+ Alpha virt. eigenvalues --    0.54636   0.59521   0.69016   0.71412   0.74395
+ Alpha virt. eigenvalues --    0.77131   0.81673   0.85139   0.87095   0.91238
+ Alpha virt. eigenvalues --    0.91271   0.93799   0.97991   1.04672   1.05713
+ Alpha virt. eigenvalues --    1.11727   1.38951   1.39436   1.40569   1.41297
+ Alpha virt. eigenvalues --    1.41680   1.65388   1.72479   1.72839   1.86331
+ Alpha virt. eigenvalues --    2.03496   2.03550   2.13434   2.13719   2.40431
+ Alpha virt. eigenvalues --    2.47534   2.49734   2.51931   2.53183   2.65888
+ Alpha virt. eigenvalues --    2.65924   2.74889   2.78619   2.78725   2.86625
+ Alpha virt. eigenvalues --    2.93077   2.95140   2.96928   2.97407   3.07371
+ Alpha virt. eigenvalues --    3.09066   3.18312   3.18391   3.71185   3.71838
+ Alpha virt. eigenvalues --    3.77654   3.85521   4.01900   4.03163   4.32935
+ Alpha virt. eigenvalues --    4.41300   4.42494   4.50467   4.58133   5.27650
+ Alpha virt. eigenvalues --    5.39326   5.41993   5.56745   5.56860   7.00436
+ Alpha virt. eigenvalues --    8.94149  24.05134  38.23568  39.96976
+          Condensed to atoms (all electrons):
+               1          2          3          4          5          6
+     1  C    0.002767  -0.000785  -0.000485   0.000233   0.004838  -0.000080
+     2  O   -0.000785   0.000578   0.000003   0.000009  -0.000145   0.000000
+     3  O   -0.000485   0.000003   0.000356   0.000231   0.000068   0.000040
+     4  C    0.000233   0.000009   0.000231   4.092000   0.584749   0.597781
+     5  O    0.004838  -0.000145   0.000068   0.584749   7.790476  -0.020734
+     6  O   -0.000080   0.000000   0.000040   0.597781  -0.020734   7.782374
+ Mulliken charges:
+               1
+     1  C   -0.006488
+     2  O    0.000340
+     3  O   -0.000214
+     4  C    0.724997
+     5  O   -0.359254
+     6  O   -0.359381
+ Sum of Mulliken charges =   0.00000
+ Mulliken charges with hydrogens summed into heavy atoms:
+               1
+     1  C   -0.006488
+     2  O    0.000340
+     3  O   -0.000214
+     4  C    0.724997
+     5  O   -0.359254
+     6  O   -0.359381
+         Mulliken charges condensed to fragments:
+      1     -0.006361
+      2      0.006361
+ Electronic spatial extent (au):  <R**2>=           1131.2478
+ Charge=              0.0000 electrons
+ Dipole moment (field-independent basis, Debye):
+    X=              0.0497    Y=              0.0000    Z=              0.0310  Tot=              0.0585
+ Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=            -14.1901   YY=            -14.4078   ZZ=            -18.8007
+   XY=              0.0000   XZ=              0.1150   YZ=              0.0000
+ Traceless Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=              1.6095   YY=              1.3917   ZZ=             -3.0012
+   XY=              0.0000   XZ=              0.1150   YZ=              0.0000
+ Octapole moment (field-independent basis, Debye-Ang**2):
+  XXX=           -131.0680  YYY=              0.0000  ZZZ=           -108.1663  XYY=            -43.9392
+  XXY=              0.0000  XXZ=            -27.1928  XZZ=            -57.3387  YZZ=              0.0000
+  YYZ=            -27.5622  XYZ=              0.0000
+ Hexadecapole moment (field-independent basis, Debye-Ang**3):
+ XXXX=           -812.1078 YYYY=            -10.2917 ZZZZ=           -513.3685 XXXY=              0.0000
+ XXXZ=           -251.1160 YYYX=              0.0000 YYYZ=              0.0000 ZZZX=           -330.0220
+ ZZZY=              0.0000 XXYY=           -137.4713 XXZZ=           -245.5031 YYZZ=            -70.5657
+ XXYZ=              0.0000 YYXZ=            -84.0882 ZZXY=              0.0000
+ N-N= 5.839196784441D+01 E-N=-5.598396639837D+02  KE= 1.869954289885D+02
+ CPIOFr:  IOpCl= 0 IRwI=-1 IRwCP=  731 ICalc=  2 LCPTot=       13308 Len1MO=       33882 IndFrg=      114954
+ CPIOFr:  IOpCl= 0 IRwI=-2 IRwCP=20731 ICalc=  3 LCPTot=        5514 Len1MO=       12654 IndFrg=       56130
+ CPIOFr:  IOpCl= 0 IRwI= 4 IRwCP=20731 ICalc=  3 LCPTot=        5514 Len1MO=       12654 IndFrg=       56130
+ Counterpoise: doing MCBS calculation for fragment   1
+ Basis read from rwf:  (6D, 7F)
+    45 basis functions,    84 primitive gaussians,    45 cartesian basis functions
+    11 alpha electrons       11 beta electrons
+       nuclear repulsion energy        58.3919678444 Hartrees.
+ NAtoms=    6 NActive=    3 NUniq=    3 SFac= 1.00D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    262144 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned off.
+ One-electron integrals computed using PRISM.
+ NBasis=    45 RedAO= T EigKep=  2.80D-03  NBF=    45
+ NBsUse=    45 1.00D-06 EigRej= -1.00D+00 NBFU=    45
+ ExpMin= 1.69D-01 ExpMax= 5.48D+03 ExpMxC= 8.25D+02 IAcc=1 IRadAn=         1 AccDes= 0.00D+00
+ Harris functional with IExCor=  402 and IRadAn=       1 diagonalized for initial guess.
+ HarFok:  IExCor=  402 AccDes= 0.00D+00 IRadAn=         1 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=     500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Symmetry not used in FoFCou.
+ Keep R1 ints in memory in canonical form, NReq=1421955.
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ Integral accuracy reduced to 1.0D-05 until final iterations.
+ Initial convergence to 1.0D-05 achieved.  Increase integral accuracy.
+ SCF Done:  E(RB3LYP) =  -188.580590858     A.U. after    9 cycles
+            NFock=  9  Conv=0.53D-08     -V/T= 2.0085
+
+ **********************************************************************
+
+            Population analysis using the SCF density.
+
+ **********************************************************************
+
+ Alpha  occ. eigenvalues --  -19.23459 -19.23458 -10.38194  -1.16524  -1.12393
+ Alpha  occ. eigenvalues --   -0.56062  -0.51678  -0.51593  -0.51593  -0.37026
+ Alpha  occ. eigenvalues --   -0.37026
+ Alpha virt. eigenvalues --    0.03635   0.03635   0.08901   0.36532   0.47129
+ Alpha virt. eigenvalues --    0.47129   0.59099   0.74265   0.78191   0.87452
+ Alpha virt. eigenvalues --    0.87452   1.04428   1.04428   1.05608   1.38235
+ Alpha virt. eigenvalues --    1.39036   1.39036   1.41395   1.41395   1.72556
+ Alpha virt. eigenvalues --    1.72556   1.83462   2.03586   2.03586   2.13519
+ Alpha virt. eigenvalues --    2.13519   2.75132   2.92628   2.96997   2.96997
+ Alpha virt. eigenvalues --    3.06620   3.75496   4.41020   4.46046
+          Condensed to atoms (all electrons):
+               1          2          3
+     1  C    4.089623   0.596714   0.596714
+     2  O    0.596714   7.782800  -0.021040
+     3  O    0.596714  -0.021040   7.782800
+ Mulliken charges:
+               1
+     1  C    0.716949
+     2  O   -0.358474
+     3  O   -0.358474
+     4  C    0.000000
+     5  O    0.000000
+     6  O    0.000000
+ Sum of Mulliken charges =   0.00000
+ Mulliken charges with hydrogens summed into heavy atoms:
+               1
+     1  C    0.716949
+     2  O   -0.358474
+     3  O   -0.358474
+     4  C    0.000000
+     5  O    0.000000
+     6  O    0.000000
+         Mulliken charges condensed to fragments:
+      1      0.000000
+      2      0.000000
+ Electronic spatial extent (au):  <R**2>=            112.3457
+ Charge=              0.0000 electrons
+ Dipole moment (field-independent basis, Debye):
+    X=              0.0000    Y=              0.0000    Z=              0.0000  Tot=              0.0000
+ Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=            -14.4072   YY=            -14.4072   ZZ=            -18.8833
+   XY=              0.0000   XZ=              0.0000   YZ=              0.0000
+ Traceless Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=              1.4920   YY=              1.4920   ZZ=             -2.9840
+   XY=              0.0000   XZ=              0.0000   YZ=              0.0000
+ Octapole moment (field-independent basis, Debye-Ang**2):
+  XXX=              0.0000  YYY=              0.0000  ZZZ=              0.0000  XYY=              0.0000
+  XXY=              0.0000  XXZ=              0.0000  XZZ=              0.0000  YZZ=              0.0000
+  YYZ=              0.0000  XYZ=              0.0000
+ Hexadecapole moment (field-independent basis, Debye-Ang**3):
+ XXXX=            -10.2910 YYYY=            -10.2910 ZZZZ=            -99.1570 XXXY=              0.0000
+ XXXZ=              0.0000 YYYX=              0.0000 YYYZ=              0.0000 ZZZX=              0.0000
+ ZZZY=              0.0000 XXYY=             -3.4303 XXZZ=            -17.8206 YYZZ=            -17.8206
+ XXYZ=              0.0000 YYXZ=              0.0000 ZZXY=              0.0000
+ N-N= 5.839196784441D+01 E-N=-5.598661239253D+02  KE= 1.870003103555D+02
+ CPIOFr:  IOpCl= 0 IRwI=-1 IRwCP=  731 ICalc=  3 LCPTot=       13308 Len1MO=       33882 IndFrg=      148836
+ CPIOFr:  IOpCl= 0 IRwI=-2 IRwCP=20731 ICalc=  4 LCPTot=        5514 Len1MO=       12654 IndFrg=       68784
+ CPIOFr:  IOpCl= 0 IRwI= 4 IRwCP=20731 ICalc=  4 LCPTot=        5514 Len1MO=       12654 IndFrg=       68784
+ Counterpoise: doing MCBS calculation for fragment   2
+ Basis read from rwf:  (6D, 7F)
+    45 basis functions,    84 primitive gaussians,    45 cartesian basis functions
+    11 alpha electrons       11 beta electrons
+       nuclear repulsion energy        58.3919678444 Hartrees.
+ NAtoms=    6 NActive=    3 NUniq=    3 SFac= 1.00D+00 NAtFMM=   60 NAOKFM=F Big=F
+ Integral buffers will be    262144 words long.
+ Raffenetti 2 integral format.
+ Two-electron integral symmetry is turned off.
+ One-electron integrals computed using PRISM.
+ NBasis=    45 RedAO= T EigKep=  2.80D-03  NBF=    45
+ NBsUse=    45 1.00D-06 EigRej= -1.00D+00 NBFU=    45
+ ExpMin= 1.69D-01 ExpMax= 5.48D+03 ExpMxC= 8.25D+02 IAcc=1 IRadAn=         1 AccDes= 0.00D+00
+ Harris functional with IExCor=  402 and IRadAn=       1 diagonalized for initial guess.
+ HarFok:  IExCor=  402 AccDes= 0.00D+00 IRadAn=         1 IDoV= 1 UseB2=F ITyADJ=14
+ ICtDFT=  3500011 ScaDFX=  1.000000  1.000000  1.000000  1.000000
+ FoFCou: FMM=F IPFlag=           0 FMFlag=      100000 FMFlg1=           0
+         NFxFlg=           0 DoJE=T BraDBF=F KetDBF=T FulRan=T
+         wScrn=  0.000000 ICntrl=     500 IOpCl=  0 I1Cent=   200000004 NGrid=           0
+         NMat0=    1 NMatS0=      1 NMatT0=    0 NMatD0=    1 NMtDS0=    0 NMtDT0=    0
+ Symmetry not used in FoFCou.
+ Keep R1 ints in memory in canonical form, NReq=1421955.
+ Requested convergence on RMS density matrix=1.00D-08 within 128 cycles.
+ Requested convergence on MAX density matrix=1.00D-06.
+ Requested convergence on             energy=1.00D-06.
+ No special actions if energy rises.
+ Integral accuracy reduced to 1.0D-05 until final iterations.
+ Initial convergence to 1.0D-05 achieved.  Increase integral accuracy.
+ SCF Done:  E(RB3LYP) =  -188.580590858     A.U. after    9 cycles
+            NFock=  9  Conv=0.47D-08     -V/T= 2.0085
+
+ **********************************************************************
+
+            Population analysis using the SCF density.
+
+ **********************************************************************
+
+ Alpha  occ. eigenvalues --  -19.23459 -19.23458 -10.38194  -1.16524  -1.12393
+ Alpha  occ. eigenvalues --   -0.56062  -0.51678  -0.51593  -0.51593  -0.37026
+ Alpha  occ. eigenvalues --   -0.37026
+ Alpha virt. eigenvalues --    0.03635   0.03635   0.08901   0.36532   0.47129
+ Alpha virt. eigenvalues --    0.47129   0.59099   0.74265   0.78191   0.87452
+ Alpha virt. eigenvalues --    0.87452   1.04428   1.04428   1.05608   1.38235
+ Alpha virt. eigenvalues --    1.39036   1.39036   1.41395   1.41395   1.72556
+ Alpha virt. eigenvalues --    1.72556   1.83462   2.03586   2.03586   2.13519
+ Alpha virt. eigenvalues --    2.13519   2.75132   2.92628   2.96997   2.96997
+ Alpha virt. eigenvalues --    3.06620   3.75496   4.41020   4.46046
+          Condensed to atoms (all electrons):
+               1          2          3
+     1  C    4.089623   0.596714   0.596714
+     2  O    0.596714   7.782800  -0.021040
+     3  O    0.596714  -0.021040   7.782800
+ Mulliken charges:
+               1
+     1  C    0.000000
+     2  O    0.000000
+     3  O    0.000000
+     4  C    0.716948
+     5  O   -0.358474
+     6  O   -0.358474
+ Sum of Mulliken charges =   0.00000
+ Mulliken charges with hydrogens summed into heavy atoms:
+               1
+     1  C    0.000000
+     2  O    0.000000
+     3  O    0.000000
+     4  C    0.716948
+     5  O   -0.358474
+     6  O   -0.358474
+         Mulliken charges condensed to fragments:
+      1      0.000000
+      2      0.000000
+ Electronic spatial extent (au):  <R**2>=           1131.4702
+ Charge=              0.0000 electrons
+ Dipole moment (field-independent basis, Debye):
+    X=              0.0000    Y=              0.0000    Z=              0.0000  Tot=              0.0000
+ Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=            -14.4072   YY=            -14.4072   ZZ=            -18.8833
+   XY=              0.0000   XZ=              0.0000   YZ=              0.0000
+ Traceless Quadrupole moment (field-independent basis, Debye-Ang):
+   XX=              1.4920   YY=              1.4920   ZZ=             -2.9840
+   XY=              0.0000   XZ=              0.0000   YZ=              0.0000
+ Octapole moment (field-independent basis, Debye-Ang**2):
+  XXX=           -131.8694  YYY=              0.0000  ZZZ=           -108.4278  XYY=            -43.9565
+  XXY=              0.0000  XXZ=            -27.5754  XZZ=            -57.6129  YZZ=              0.0000
+  YYZ=            -27.5754  XYZ=              0.0000
+ Hexadecapole moment (field-independent basis, Debye-Ang**3):
+ XXXX=           -814.9581 YYYY=            -10.2910 ZZZZ=           -514.2184 XXXY=              0.0000
+ XXXZ=           -252.3980 YYYX=              0.0000 YYYZ=              0.0000 ZZZX=           -330.8131
+ ZZZY=              0.0000 XXYY=           -137.5415 XXZZ=           -246.3768 YYZZ=            -70.6000
+ XXYZ=              0.0000 YYXZ=            -84.1327 ZZXY=              0.0000
+ N-N= 5.839196784441D+01 E-N=-5.598661239579D+02  KE= 1.870003103713D+02
+ CPIOFr:  IOpCl= 0 IRwI=-1 IRwCP=  731 ICalc=  4 LCPTot=       13308 Len1MO=       33882 IndFrg=      182718
+ CPIOFr:  IOpCl= 0 IRwI=-2 IRwCP=  731 ICalc=  0 LCPTot=       13308 Len1MO=       33882 IndFrg=       47190
+ Counterpoise corrected energy =    -377.161514364796
+                   BSSE energy =       0.001571284924
+               sum of monomers =    -377.161181715013
+           complexation energy =      -1.19 kcal/mole (raw)
+           complexation energy =      -0.21 kcal/mole (corrected)
+ 1|1|UNPC-DESKTOP-G6KDH31|SP|RB3LYP|6-31G(d)|C2O4|ANDY|05-Dec-2025|0||#
+  b3lyp/6-31g(d) counterpoise=2 Nosymm||co2_dimer with bsse correction|
+ |0,1|C,0,0.,0.,0.|O,0,0.,0.,-1.16|O,0,0.,0.,1.16|C,0,3.051,0.,1.914|O,
+ 0,3.051,0.,0.754|O,0,3.051,0.,3.074||Version=IA32W-G09RevD.01|HF=-188.
+ 5805909|RMSD=4.745e-009|Dipole=0.,0.,0.|Quadrupole=2.1309051,2.173561,
+ -4.3044661,0.,0.1604157,0.|PG=C02H [SGH(C2O4)]||@
+
+
+      TO SUSPECT YOUR OWN MORTALITY IS TO KNOW THE BEGINNING OF TERROR.
+      TO LEARN IRREFUTABLY THAT YOU ARE MORTAL IS TO KNOW THE END
+      OF TERROR.
+
+                                                  -- JESSICA
+                                                     CHILDREN OF DUNE
+                                                     BY FRANK HERBERT
+ Job cpu time:       0 days  0 hours  0 minutes 14.0 seconds.
+ File lengths (MBytes):  RWF=      6 Int=      0 D2E=      0 Chk=      5 Scr=      1
+ Normal termination of Gaussian 09 at Fri Dec 05 02:36:09 2025.

@@ -1,0 +1,13 @@
+%chk=b3lyp_co2_dimer.chk
+# hf/3-21g counterpoise=2 Nosymm
+
+co2_dimer with bsse correction
+
+0 1 0 1 0 1
+ C(Fragment=1)          0.000    0.000    0.000
+ O(Fragment=1)          0.000    0.000   -1.160
+ O(Fragment=1)          0.000    0.000    1.160
+ C(Fragment=2)          3.051    0.000    1.914
+ O(Fragment=2)          3.051    0.000    0.754
+ O(Fragment=2)          3.051    0.000    3.074
+ 

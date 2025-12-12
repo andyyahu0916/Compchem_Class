@@ -1,0 +1,10 @@
+%chk=b3lyp_co2.chk
+# opt freq b3lyp/6-31g(d) nosymm
+
+co2 monomer
+
+0 1
+C    0.000    0.000    0.000   
+O    0.000    0.000   -1.160   
+O    0.000    0.000    1.160   
+ 
